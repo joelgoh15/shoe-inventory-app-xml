@@ -6,6 +6,18 @@
 <p>Utilizes LINQ to XML.</p>
 <p>C.R.U.D data operations.</p>
 <p>XML data file is located at "bin/debug/xml_data".</p>
+
+<p>
+  Technology stacks and approach used:
+  <ul>
+    <li>C#</li>
+	  <li>XML</li>
+    <li>LINQ to XML</li>
+    <li>Console Application</li>
+    <li>.NET Frameworok 4.7.2</li>
+  </ul>
+</p>
+
 <p>
   How to run application:
   <ol>
