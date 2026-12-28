@@ -7,10 +7,12 @@
 <p>C.R.U.D data operations.</p>
 <p>XML data file is located at "bin/debug/xml_data".</p>
 <p>
-  How to run application: <br/>
-  1. Microsoft Visual Studio 2022 IDE. <br/>
-  2. Double click "test_project4.sln" to open project. <br/>
-  3. Select "Start" button.
+  How to run application:
+  <ol>
+    <li>Microsoft Visual Studio 2022 IDE.</li>
+    <li>Double click "test_project4.sln" to open project.</li>
+    <li>Select "Start" button.</li>
+  </ol>
 </p>
 
 
