@@ -14,7 +14,7 @@
 	  <li>XML</li>
     <li>LINQ to XML</li>
     <li>Console Application</li>
-    <li>.NET Frameworok 4.7.2</li>
+    <li>.NET Framework 4.7.2</li>
   </ul>
 </p>
 
